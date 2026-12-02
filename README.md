@@ -4,7 +4,7 @@ Fundação técnica para o site institucional da MS Policarbonato. As sete pági
 
 ## Desenvolvimento local
 
-Abra `index.html` no navegador. Para servir apenas os arquivos publicáveis, copie `index.html`, `pages/` e `assets/` para um diretório separado e execute nele `python -m http.server 8000 --bind 127.0.0.1`.
+Abra `index.html` no navegador. Para servir apenas os arquivos publicáveis, monte a pasta conforme a seção Publicação futura e execute nela `python -m http.server 8000 --bind 127.0.0.1`.
 
 ## Estrutura
 
@@ -20,4 +20,4 @@ O breakpoint de `48rem` é definido em `components.css`. O script lê o modo de 
 
 ## Publicação futura
 
-Monte a pasta de publicação com `index.html`, `pages/` e `assets/`. Use essa lista explícita também ao publicar a partir do sistema de arquivos. A regra do Git protege o acervo no versionamento local.
+Monte a pasta de publicação com `index.html`, `pages/` e os subdiretórios `assets/css/`, `assets/js/`, `assets/img/`, `assets/icons/` e `assets/videos/`. Use essa lista explícita também ao publicar a partir do sistema de arquivos. A pasta `assets/assets_materiais/` guarda os originais de preparação e, assim como `materiais-cliente/`, está excluída do Git e da lista de publicação. Os cards usam as versões otimizadas em `assets/img/produtos/`.

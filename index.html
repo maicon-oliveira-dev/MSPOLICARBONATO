@@ -16,9 +16,23 @@
     <a class="skip-link" href="#main-content">Pular para o conteúdo</a>
 
     <header class="site-header">
+        <div class="site-topbar">
+            <div class="container site-topbar__inner">
+                <span>MS Policarbonato</span>
+                <a class="site-social" href="https://www.instagram.com/mspolicarbonato/" aria-label="Instagram da MS Policarbonato">
+                    <span class="site-social__icon" aria-hidden="true"></span>
+                    <span>Instagram</span>
+                </a>
+            </div>
+        </div>
         <div class="container site-header__inner">
-            <a class="site-brand" href="index.html" aria-label="MS Policarbonato — início">MS Policarbonato</a>
-            <button class="menu-button" type="button" aria-controls="site-nav" aria-expanded="false" hidden>Menu</button>
+            <a class="site-brand" href="index.html" aria-label="MS Policarbonato — início">
+                <img src="assets/img/logo/Logo%203D%20MS%20Policarbonato%20em%20Preto%20e%20Dourado.webp" width="288" height="288" alt="MS Policarbonato">
+            </a>
+            <button class="menu-button" type="button" aria-controls="site-nav" aria-expanded="false" hidden>
+                <span class="menu-button__icon" aria-hidden="true"></span>
+                <span>Menu</span>
+            </button>
             <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
                 <ul class="site-nav__list">
                     <li><a href="index.html" aria-current="page">Início</a></li>
@@ -26,20 +40,290 @@
                     <li><a href="pages/aplicacoes.html">Aplicações</a></li>
                     <li><a href="pages/marcas.html">Marcas</a></li>
                     <li><a href="pages/projetos.html">Projetos</a></li>
-                    <li><a href="pages/sobre.html">Sobre nós</a></li>
+                    <li><a href="pages/sobre.html">Sobre</a></li>
                     <li><a href="pages/contato.html">Contato</a></li>
                 </ul>
+                <a class="site-nav__cta" href="pages/contato.html">Fale conosco</a>
             </nav>
         </div>
     </header>
 
-    <main class="container home-intro" id="main-content" tabindex="-1">
-        <h1>MS Policarbonato</h1>
-        <p>Conteúdo institucional em preparação.</p>
+    <main id="main-content" tabindex="-1">
+        <section class="home-hero" aria-labelledby="hero-title">
+            <picture class="home-hero__media">
+                <img
+                    src="assets/img/hero/Terra%C3%A7o%20Moderno%20com%20Amostras%20de%20Policarbonato.webp"
+                    width="1672"
+                    height="941"
+                    alt=""
+                    fetchpriority="high"
+                >
+            </picture>
+
+            <div class="container home-hero__inner">
+                <div class="home-hero__panel">
+                    <h1 id="hero-title">Policarbonato para projetos de arquitetura</h1>
+                    <p>Conheça os produtos da MS Policarbonato e explore possibilidades para coberturas e outros projetos.</p>
+                    <div class="home-hero__actions">
+                        <a class="home-hero__link home-hero__link--primary" href="pages/produtos.html">Conhecer produtos</a>
+                        <a class="home-hero__link" href="pages/contato.html">Fale conosco</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="materials-section" aria-labelledby="materials-title">
+            <div class="container">
+                <header class="materials-section__intro">
+                    <p class="materials-section__eyebrow">Nossa linha de materiais</p>
+                    <h2 id="materials-title">Qualidade que transforma projetos</h2>
+                    <p class="materials-section__description">Conheça nossa linha de materiais e descubra novas possibilidades para coberturas, revestimentos, acabamentos e diferentes aplicações.</p>
+                </header>
+
+                <ul class="materials-section__grid">
+                    <li class="material-card">
+                        <div class="material-card__media">
+                            <img src="assets/img/produtos/policarbonato.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Chapas de policarbonato alveolar transparentes e bronze.">
+                        </div>
+                        <div class="material-card__body">
+                            <h3>Policarbonato</h3>
+                            <p>Versatilidade e luminosidade para coberturas e diferentes aplicações arquitetônicas.</p>
+                            <a href="pages/produtos.html">Ver produtos <span aria-hidden="true">→</span></a>
+                        </div>
+                    </li>
+                    <li class="material-card">
+                        <div class="material-card__media">
+                            <img src="assets/img/produtos/acm.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Painéis de ACM com diferentes acabamentos.">
+                        </div>
+                        <div class="material-card__body">
+                            <h3>ACM</h3>
+                            <p>Soluções para revestimentos, fachadas e acabamentos contemporâneos.</p>
+                            <a href="pages/produtos.html">Ver produtos <span aria-hidden="true">→</span></a>
+                        </div>
+                    </li>
+                    <li class="material-card">
+                        <div class="material-card__media">
+                            <img src="assets/img/produtos/acrilicos.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Chapas de acrílico transparentes e coloridas.">
+                        </div>
+                        <div class="material-card__body">
+                            <h3>Acrílicos</h3>
+                            <p>Transparência, variedade e possibilidades para projetos comerciais e personalizados.</p>
+                            <a href="pages/produtos.html">Ver produtos <span aria-hidden="true">→</span></a>
+                        </div>
+                    </li>
+                    <li class="material-card">
+                        <div class="material-card__media">
+                            <img src="assets/img/produtos/suprimentos.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Perfis de alumínio, fitas e acessórios de fixação.">
+                        </div>
+                        <div class="material-card__body">
+                            <h3>Suprimentos</h3>
+                            <p>Perfis, acessórios e materiais complementares para diferentes aplicações.</p>
+                            <a href="pages/produtos.html">Ver produtos <span aria-hidden="true">→</span></a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section-divider" aria-labelledby="project-call-title">
+            <div class="container section-divider__inner">
+                <div class="section-divider__content">
+                    <h2 id="project-call-title">Qual material seu projeto precisa?</h2>
+                    <p>Conte o que você está planejando e converse com a MS Policarbonato sobre as opções para sua aplicação.</p>
+                    <a class="section-divider__cta" href="pages/contato.html">Fale sobre seu projeto <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="section-divider__visual">
+                    <img src="assets/img/faixa/Banner%20Industrial%20de%20Policarbonato%20em%20Camadas.webp" width="2172" height="724" loading="lazy" decoding="async" alt="Arte da MS Policarbonato com chapas coloridas e perfis metálicos.">
+                </div>
+            </div>
+        </section>
+        <section class="applications-section" aria-labelledby="applications-title">
+            <div class="container applications-section__layout">
+                <div class="applications-section__intro">
+                    <p class="applications-section__eyebrow">Possibilidades de aplicação</p>
+                    <h2 class="applications-section__title" id="applications-title">Grandes projetos começam com os materiais certos.</h2>
+                    <p class="applications-section__description">Da arquitetura residencial aos projetos comerciais e industriais, descubra como nossos materiais podem transformar diferentes espaços.</p>
+                    <div class="applications-section__actions">
+                        <a class="button applications-section__cta" href="pages/aplicacoes.html">Explorar aplicações <span aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+
+                <ul class="applications-section__list">
+                    <li class="application-item">
+                        <img class="application-item__icon" src="assets/icons/applications/residencial.svg" width="24" height="24" alt="">
+                        <div class="application-item__content">
+                            <h3 class="application-item__title">Arquitetura residencial</h3>
+                            <p class="application-item__description">Pergolados, garagens, coberturas e áreas de convivência.</p>
+                        </div>
+                        <span class="application-item__number" aria-hidden="true">01</span>
+                    </li>
+                    <li class="application-item">
+                        <img class="application-item__icon" src="assets/icons/applications/comercial.svg" width="24" height="24" alt="">
+                        <div class="application-item__content">
+                            <h3 class="application-item__title">Fachadas e espaços comerciais</h3>
+                            <p class="application-item__description">Revestimentos, marquises, acabamentos e comunicação visual.</p>
+                        </div>
+                        <span class="application-item__number" aria-hidden="true">02</span>
+                    </li>
+                    <li class="application-item">
+                        <img class="application-item__icon" src="assets/icons/applications/industrial.svg" width="24" height="24" alt="">
+                        <div class="application-item__content">
+                            <h3 class="application-item__title">Aplicações industriais</h3>
+                            <p class="application-item__description">Coberturas, fechamentos e soluções para iluminação natural.</p>
+                        </div>
+                        <span class="application-item__number" aria-hidden="true">03</span>
+                    </li>
+                    <li class="application-item">
+                        <img class="application-item__icon" src="assets/icons/applications/personalizado.svg" width="24" height="24" alt="">
+                        <div class="application-item__content">
+                            <h3 class="application-item__title">Projetos personalizados</h3>
+                            <p class="application-item__description">Divisórias, elementos decorativos, acabamentos e soluções criativas.</p>
+                        </div>
+                        <span class="application-item__number" aria-hidden="true">04</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <section class="projects-section" aria-labelledby="projects-title">
+            <div class="container">
+                <header class="projects-section__header">
+                    <div class="projects-section__intro">
+                        <p class="projects-section__eyebrow">Materiais na prática</p>
+                        <h2 id="projects-title">Projetos que inspiram.</h2>
+                        <p class="projects-section__description">Conheça diferentes possibilidades de aplicação dos nossos materiais em espaços residenciais, comerciais e coletivos.</p>
+                    </div>
+                    <a class="button projects-section__cta" href="pages/projetos.html">Ver todos os projetos <span aria-hidden="true">↗</span></a>
+                </header>
+
+                <div class="projects-section__grid">
+                    <figure class="project-card project-card--featured">
+                        <img class="project-card__media" src="assets/img/projetos/cobertura-residencial.webp" width="1600" height="1204" loading="lazy" decoding="async" alt="Cobertura translúcida com estrutura escura instalada junto a uma casa.">
+                        <figcaption class="project-card__caption">
+                            <span class="project-card__category">Residencial</span>
+                            <span class="project-card__title">Coberturas residenciais</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="project-card">
+                        <img class="project-card__media" src="assets/img/projetos/pergolado-residencial.webp" width="1024" height="576" loading="lazy" decoding="async" alt="Pergolado de madeira sobre um pátio junto ao jardim.">
+                        <figcaption class="project-card__caption">
+                            <span class="project-card__category">Áreas externas</span>
+                            <span class="project-card__title">Pergolados</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="project-card">
+                        <img class="project-card__media" src="assets/img/projetos/cobertura-condominial.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="Cobertura translúcida com estrutura metálica na entrada de um edifício residencial.">
+                        <figcaption class="project-card__caption">
+                            <span class="project-card__category">Espaços coletivos</span>
+                            <span class="project-card__title">Coberturas condominiais</span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+        <section class="about-section" aria-labelledby="about-title">
+            <div class="container about-section__layout">
+                <div class="about-section__content">
+                    <p class="about-section__eyebrow">Quem somos</p>
+                    <h2 class="about-section__title" id="about-title">Conectamos materiais a grandes possibilidades.</h2>
+                    <div class="about-section__description">
+                        <p>A MS Policarbonato reúne materiais e suprimentos para diferentes necessidades da construção, arquitetura e comunicação visual.</p>
+                        <p>Nosso propósito é aproximar profissionais, empresas e clientes das soluções adequadas para seus projetos.</p>
+                    </div>
+                    <div class="about-section__actions">
+                        <a class="button about-section__cta" href="pages/sobre.html">Conheça nossa empresa <span aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+
+                <div class="about-section__brand-panel">
+                    <img class="about-section__logo" src="assets/img/logo/Logo%203D%20MS%20Policarbonato%20em%20Preto%20e%20Dourado.webp" width="288" height="288" loading="lazy" decoding="async" alt="MS Policarbonato">
+                    <ul class="about-section__highlights">
+                        <li class="about-highlight">
+                            <img class="about-highlight__icon" src="assets/icons/applications/personalizado.svg" width="24" height="24" alt="">
+                            <span class="about-highlight__label">Materiais</span>
+                        </li>
+                        <li class="about-highlight">
+                            <img class="about-highlight__icon" src="assets/icons/institucional/atendimento.svg" width="24" height="24" alt="">
+                            <span class="about-highlight__label">Atendimento</span>
+                        </li>
+                        <li class="about-highlight">
+                            <img class="about-highlight__icon" src="assets/icons/institucional/solucoes.svg" width="24" height="24" alt="">
+                            <span class="about-highlight__label">Soluções</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section class="contact-strip" aria-labelledby="contact-strip-title">
+            <div class="container contact-strip__layout">
+                <div class="contact-strip__content">
+                    <h2 class="contact-strip__title" id="contact-strip-title">Vamos conversar sobre seu próximo projeto?</h2>
+                    <p class="contact-strip__description">Encontre os materiais certos para sua necessidade.</p>
+                </div>
+                <div class="contact-strip__actions">
+                    <a class="button contact-strip__button" href="pages/contato.html">
+                        <img class="contact-strip__icon" src="assets/icons/institucional/atendimento.svg" width="16" height="16" alt="">
+                        Fale conosco
+                    </a>
+                </div>
+            </div>
+        </section>
     </main>
 
     <footer class="site-footer">
-        <div class="container">MS Policarbonato</div>
+        <div class="site-footer__main">
+            <div class="container site-footer__grid">
+                <div class="site-footer__brand">
+                    <a class="site-footer__logo" href="index.html" aria-label="MS Policarbonato — início">
+                        <img src="assets/img/logo/Logo%203D%20MS%20Policarbonato%20em%20Preto%20e%20Dourado.webp" width="288" height="288" loading="lazy" decoding="async" alt="MS Policarbonato">
+                    </a>
+                    <p class="site-footer__description">Materiais e soluções para arquitetura, construção e comunicação visual.</p>
+                </div>
+
+                <nav class="site-footer__column" aria-label="Navegação do rodapé">
+                    <h2 class="site-footer__heading">Navegação</h2>
+                    <ul class="site-footer__links" role="list">
+                        <li><a href="index.html" aria-current="page">Início</a></li>
+                        <li><a href="pages/produtos.html">Produtos</a></li>
+                        <li><a href="pages/aplicacoes.html">Aplicações</a></li>
+                        <li><a href="pages/marcas.html">Marcas</a></li>
+                        <li><a href="pages/projetos.html">Projetos</a></li>
+                        <li><a href="pages/sobre.html">Sobre nós</a></li>
+                        <li><a href="pages/contato.html">Contato</a></li>
+                    </ul>
+                </nav>
+
+                <div class="site-footer__column">
+                    <h2 class="site-footer__heading">Nossos materiais</h2>
+                    <ul class="site-footer__links" role="list">
+                        <li><a href="pages/produtos.html">Policarbonato</a></li>
+                        <li><a href="pages/produtos.html">ACM</a></li>
+                        <li><a href="pages/produtos.html">Acrílicos</a></li>
+                        <li><a href="pages/produtos.html">Suprimentos</a></li>
+                    </ul>
+                </div>
+
+                <div class="site-footer__column site-footer__contact">
+                    <h2 class="site-footer__heading">Fale conosco</h2>
+                    <ul class="site-footer__links" role="list">
+                        <li><a href="pages/contato.html">Página de contato <span aria-hidden="true">↗</span></a></li>
+                    </ul>
+                    <ul class="site-footer__socials" role="list">
+                        <li>
+                            <a href="https://www.instagram.com/mspolicarbonato/" aria-label="Instagram da MS Policarbonato">
+                                <img src="assets/icons/institucional/instagram.svg" width="18" height="18" alt="">
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="site-footer__bottom">
+            <div class="container site-footer__bottom-inner">
+                <p class="site-footer__copyright">© <span data-footer-year>2026</span> MS Policarbonato. Todos os direitos reservados.</p>
+                <p class="site-footer__credit">Desenvolvido por <strong>MStack Digital</strong></p>
+            </div>
+        </div>
     </footer>
 </body>
 </html>
