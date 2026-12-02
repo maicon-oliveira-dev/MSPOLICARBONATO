@@ -1,0 +1,15 @@
+/* 01. Introdução da página inicial */
+.home-intro {
+    padding-block: var(--space-7);
+}
+
+.home-intro h1 {
+    max-width: 16ch;
+    font-size: var(--text-2xl);
+    overflow-wrap: anywhere;
+}
+
+.home-intro p {
+    margin-top: var(--space-4);
+    color: var(--color-ink-muted);
+}

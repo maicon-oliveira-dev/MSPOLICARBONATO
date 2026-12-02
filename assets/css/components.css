@@ -1,0 +1,112 @@
+/* 01. Cabeçalho e navegação */
+.site-header {
+    --navigation-mode: mobile;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.site-header__inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: var(--space-3);
+    padding-block: var(--space-3);
+}
+
+.site-brand {
+    width: fit-content;
+    font-size: var(--text-lg);
+    font-weight: 700;
+    overflow-wrap: anywhere;
+    text-decoration: none;
+}
+
+.menu-button {
+    min-height: 2.75rem;
+    padding-inline: var(--space-3);
+    border: 1px solid var(--color-border-strong);
+    border-radius: var(--radius-sm);
+    background: var(--color-surface);
+    color: var(--color-ink);
+}
+
+.site-nav {
+    grid-column: 1 / -1;
+    min-width: 0;
+}
+
+.site-nav__list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+}
+
+.site-nav a {
+    display: flex;
+    min-height: 2.75rem;
+    align-items: center;
+    padding-inline: var(--space-2);
+    border-radius: var(--radius-sm);
+    font-size: var(--text-sm);
+    text-decoration: none;
+}
+
+.site-nav a:hover,
+.site-nav a[aria-current="page"] {
+    background: var(--color-surface-raised);
+    text-decoration: underline;
+}
+
+/* 02. Navegação em telas largas */
+@media (min-width: 48rem) {
+    .site-header {
+        --navigation-mode: desktop;
+    }
+
+    .site-header__inner {
+        grid-template-columns: auto minmax(0, 1fr);
+        gap: var(--space-4);
+    }
+
+    .site-nav {
+        grid-column: 2;
+        justify-self: end;
+    }
+
+    .site-nav__list {
+        flex-flow: row wrap;
+        justify-content: flex-end;
+    }
+}
+
+/* 03. Botão de ação reutilizável */
+.button {
+    display: inline-flex;
+    min-height: 2.75rem;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-3) var(--space-4);
+    border: 1px solid var(--color-ink);
+    border-radius: var(--radius-sm);
+    background: var(--color-ink);
+    color: var(--color-surface);
+    font-size: var(--text-sm);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-decoration: none;
+    transition: background-color var(--transition-fast), color var(--transition-fast), transform var(--transition-fast);
+}
+
+.button:hover {
+    background: var(--color-surface);
+    color: var(--color-ink);
+    transform: translateY(-2px);
+}
+
+/* 04. Rodapé */
+.site-footer {
+    margin-top: auto;
+    padding-block: var(--space-5);
+    border-top: 1px solid var(--color-border);
+    color: var(--color-ink-muted);
+    font-size: var(--text-sm);
+}
