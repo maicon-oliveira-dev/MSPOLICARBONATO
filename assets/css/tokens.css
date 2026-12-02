@@ -44,3 +44,35 @@
     --z-menu: 20;
     --z-skip-link: 30;
 }
+
+/* 02. Identidade visual e cabeçalho */
+:root {
+    --color-brand-primary: #F58220;
+    --color-brand-primary-hover: #E46F0C;
+    --color-brand-black: #08090B;
+    --color-brand-graphite: #141619;
+    --color-brand-metal: #C4C8CC;
+    --color-brand-white: #F5F5F5;
+
+    --header-background: var(--color-brand-graphite);
+    --topbar-background: var(--color-brand-black);
+    --topbar-text: var(--color-brand-metal);
+    --header-nav-text: var(--color-brand-white);
+    --header-nav-active: var(--color-brand-primary);
+    --header-nav-hover: var(--color-brand-primary);
+    --header-link-surface: #202327;
+    --header-border: #373b40;
+    --header-shadow: 0 4px 14px rgb(8 9 11 / 14%);
+    --header-focus: var(--color-brand-primary);
+    --header-transition: var(--transition-fast);
+
+    --header-logo-mobile: 3.5rem;
+    --header-logo-tablet: 4.5rem;
+    --header-logo-desktop: 5.25rem;
+    --header-target: 2.75rem;
+    --header-topbar-height: 2rem;
+    --header-padding-block: var(--space-2);
+    --header-gap: var(--space-3);
+    --header-nav-gap: var(--space-1);
+    --header-link-padding: var(--space-2);
+}
