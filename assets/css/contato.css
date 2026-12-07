@@ -169,6 +169,18 @@
     border-top: 1px solid var(--color-border);
 }
 
+.contact-location__map {
+    gap: var(--space-2);
+}
+
+.contact-location__map::before {
+    content: "";
+    flex: 0 0 1.25rem;
+    height: 1.25rem;
+    background-color: currentColor;
+    mask: url("../icons/institucional/localizacao.svg") center / contain no-repeat;
+}
+
 /* 04. COMPANY FACADE */
 .contact-facade {
     width: min(100%, 42rem);
