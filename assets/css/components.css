@@ -1,8 +1,15 @@
 /* 01. Cabeçalho e barra institucional */
+:root {
+    scroll-padding-top: var(--site-header-height, 9rem);
+}
+
 .site-header {
     --navigation-mode: mobile;
     --header-logo-size: var(--header-logo-mobile);
     --color-focus: var(--header-focus);
+    position: sticky;
+    top: 0;
+    z-index: var(--z-header);
     border-bottom: 1px solid var(--header-border);
     background: var(--header-background);
     color: var(--header-nav-text);
@@ -243,9 +250,19 @@
     }
 }
 
+.site-header.site-header--compact {
+    --header-logo-size: 3rem;
+    --header-padding-block: var(--space-1);
+}
+
+.site-header--compact .site-topbar:not(:focus-within) {
+    display: none;
+}
+
 /* 04. Botão de ação reutilizável */
 .button {
     display: inline-flex;
+    max-width: 100%;
     min-height: 2.75rem;
     align-items: center;
     justify-content: center;
@@ -420,5 +437,41 @@
 
     .site-footer__bottom-inner {
         padding-block: 1.125rem;
+    }
+}
+
+@media (max-width: 47.99rem) {
+    :root {
+        scroll-padding-top: var(--site-header-height, min(29rem, 75vh));
+    }
+
+    .site-menu-pending .site-nav {
+        display: none;
+    }
+
+    .site-header {
+        --header-logo-size: 3rem;
+        --header-padding-block: var(--space-1);
+        max-height: 75vh;
+        max-height: 75dvh;
+        overflow-y: auto;
+    }
+
+    .site-social,
+    .site-footer__links a,
+    .site-footer__socials a {
+        min-height: var(--header-target);
+    }
+
+    .site-footer__socials a {
+        width: var(--header-target);
+    }
+
+    .site-footer__grid {
+        gap: var(--space-5) var(--space-4);
+    }
+
+    .site-footer__logo {
+        width: 5rem;
     }
 }

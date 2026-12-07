@@ -10,6 +10,7 @@
 
 .products-hero__layout {
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     align-items: center;
     padding-block: calc(var(--products-media-height) + var(--space-3)) var(--space-6);
 }
@@ -236,7 +237,7 @@
 .materials-nav,
 .product-category,
 .products-contact {
-    scroll-margin-top: calc(var(--header-topbar-height) + var(--header-logo-desktop) + 2 * var(--header-padding-block) + var(--space-4));
+    scroll-margin-top: var(--space-4);
 }
 
 .materials-nav {
@@ -290,6 +291,7 @@
 
 .product-category__layout {
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     align-items: center;
     gap: clamp(var(--space-5), 5vw, var(--space-8));
     padding-block: clamp(var(--space-6), 6vw, 5.5rem);
@@ -473,6 +475,20 @@
 }
 
 /* 18. RESPONSIVE */
+@media (max-width: 47.99rem) {
+    .products-hero__breadcrumb {
+        margin-bottom: var(--space-4);
+    }
+
+    .products-hero__description {
+        font-size: 0.9375rem;
+    }
+
+    .product-category__applications {
+        margin-bottom: var(--space-4);
+    }
+}
+
 @media (min-width: 23rem) {
     .materials-nav__list {
         grid-template-columns: repeat(2, minmax(0, 1fr));

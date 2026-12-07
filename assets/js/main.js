@@ -1,11 +1,6 @@
 (function () {
     "use strict";
 
-    const header = document.querySelector(".site-header");
-    if (header) {
-        window.initSiteMenu?.(header);
-    }
-
     const footerYear = document.querySelector("[data-footer-year]");
     if (footerYear) {
         footerYear.textContent = new Date().getFullYear();

@@ -91,6 +91,10 @@ h3 {
 }
 
 /* 03. Layout e utilitários */
+main {
+    overflow-wrap: anywhere;
+}
+
 [hidden] {
     display: none !important;
 }

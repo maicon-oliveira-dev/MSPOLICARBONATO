@@ -3,14 +3,16 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Página de aplicações da MS Policarbonato.">
-    <title>Aplicações | MS Policarbonato</title>
+    <meta name="description" content="Conheça diferentes aplicações de materiais em coberturas, pergolados, áreas de lazer e estruturas de circulação na galeria da MS Policarbonato.">
+    <title>Aplicações e Galeria | MS Policarbonato</title>
+    <script src="../assets/js/menu.js"></script>
     <link rel="stylesheet" href="../assets/css/tokens.css">
     <link rel="stylesheet" href="../assets/css/base.css">
     <link rel="stylesheet" href="../assets/css/components.css">
     <link rel="stylesheet" href="../assets/css/pages.css">
-    <script src="../assets/js/menu.js" defer></script>
+    <link rel="stylesheet" href="../assets/css/aplicacoes.css">
     <script src="../assets/js/main.js" defer></script>
+    <script src="../assets/js/aplicacoes.js" defer></script>
 </head>
 <body>
     <a class="skip-link" href="#main-content">Pular para o conteúdo</a>
@@ -38,7 +40,6 @@
                     <li><a href="../index.html">Início</a></li>
                     <li><a href="produtos.html">Produtos</a></li>
                     <li><a href="aplicacoes.html" aria-current="page">Aplicações</a></li>
-                    <li><a href="marcas.html">Marcas</a></li>
                     <li><a href="projetos.html">Projetos</a></li>
                     <li><a href="sobre.html">Sobre</a></li>
                     <li><a href="contato.html">Contato</a></li>
@@ -48,9 +49,237 @@
         </div>
     </header>
 
-    <main class="container page-intro" id="main-content" tabindex="-1">
-        <h1>Aplicações</h1>
-        <p>O conteúdo sobre aplicações está em preparação.</p>
+    <main id="main-content" tabindex="-1">
+        <section class="applications-hero" aria-labelledby="applications-title">
+            <picture class="applications-hero__media">
+                <img src="../assets/img/aplicacoes/hero/hero-aplicacoes.webp" width="1280" height="720" fetchpriority="high" decoding="async" alt="Cobertura clara sobre um terraço com guarda-corpo de vidro e vegetação ao fundo.">
+            </picture>
+            <div class="applications-hero__content">
+                <nav class="applications-hero__breadcrumb" aria-label="Localização na página">
+                    <ol role="list">
+                        <li><a href="../index.html">Início</a></li>
+                        <li><span aria-hidden="true">/</span> <span aria-current="page">Aplicações</span></li>
+                    </ol>
+                </nav>
+                <p class="applications-eyebrow">Materiais na prática</p>
+                <h1 id="applications-title">Possibilidades que ganham forma.</h1>
+                <p class="applications-hero__description">Explore diferentes aplicações dos materiais em espaços residenciais, áreas de convivência e estruturas de circulação.</p>
+                <a class="button applications-button applications-button--orange" href="#galeria">Explorar galeria <span aria-hidden="true">&#8595;</span></a>
+            </div>
+        </section>
+
+        <section class="applications-gallery" id="galeria" aria-labelledby="gallery-title" tabindex="-1">
+            <div class="container">
+                <div class="applications-gallery__intro">
+                    <p class="applications-eyebrow">Galeria de aplicações</p>
+                    <h2 id="gallery-title">Inspiração para diferentes espaços.</h2>
+                    <p>Conheça diferentes possibilidades de utilização dos materiais. Explore as fotografias por categoria e visualize os detalhes de cada estrutura.</p>
+                </div>
+                <div class="gallery-filters" role="group" aria-label="Filtrar fotografias por aplicação" hidden>
+                    <button class="gallery-filter" type="button" data-filter="all" aria-pressed="true">Todas <span aria-hidden="true">13</span></button>
+                    <button class="gallery-filter" type="button" data-filter="coberturas" aria-pressed="false">Coberturas residenciais <span aria-hidden="true">3</span></button>
+                    <button class="gallery-filter" type="button" data-filter="lazer" aria-pressed="false">Pergolados e lazer <span aria-hidden="true">4</span></button>
+                    <button class="gallery-filter" type="button" data-filter="circulacao" aria-pressed="false">Circulação e acessos <span aria-hidden="true">6</span></button>
+                </div>
+                <p class="gallery-status" role="status" aria-live="polite" aria-atomic="true">Exibindo 13 fotografias</p>
+                <span class="visually-hidden" id="gallery-open">Ampliar fotografia:</span>
+                <div class="gallery-grid">
+                    <figure class="gallery-item gallery-item--01" data-category="coberturas">
+                        <a class="gallery-item__media" href="../assets/img/aplicacoes/galeria/ampliadas/cobertura-residencial.webp" data-width="1600" data-height="1204" aria-labelledby="gallery-open gallery-photo-01">
+                            <img src="../assets/img/aplicacoes/galeria/miniaturas/cobertura-residencial.webp" width="768" height="578" loading="lazy" decoding="async" alt="Estrutura de cobertura com pilares escuros ao lado de uma casa.">
+                            <span class="gallery-item__expand" aria-hidden="true"><img src="../assets/icons/gallery/expand.svg" width="20" height="20" alt=""></span>
+                        </a>
+                        <figcaption class="gallery-item__caption">
+                            <span class="gallery-item__category">Coberturas residenciais</span>
+                            <strong id="gallery-photo-01">Cobertura residencial</strong>
+                            <span class="gallery-item__description">Cobertura apoiada por pilares junto a uma residência.</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="gallery-item gallery-item--02" data-category="lazer">
+                        <a class="gallery-item__media" href="../assets/img/projetos/pergolado-residencial.webp" data-width="1024" data-height="576" aria-labelledby="gallery-open gallery-photo-02">
+                            <img src="../assets/img/aplicacoes/galeria/miniaturas/pergolado-residencial.webp" width="768" height="432" loading="lazy" decoding="async" alt="Pergolado de madeira visto de frente, com gramado em primeiro plano.">
+                            <span class="gallery-item__expand" aria-hidden="true"><img src="../assets/icons/gallery/expand.svg" width="20" height="20" alt=""></span>
+                        </a>
+                        <figcaption class="gallery-item__caption">
+                            <span class="gallery-item__category">Pergolados e lazer</span>
+                            <strong id="gallery-photo-02">Pergolado residencial</strong>
+                            <span class="gallery-item__description">Vista frontal de um pergolado junto ao jardim.</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="gallery-item gallery-item--03" data-category="circulacao">
+                        <a class="gallery-item__media" href="../assets/img/aplicacoes/galeria/ampliadas/passarela-coberta-01.webp" data-width="1600" data-height="1200" aria-labelledby="gallery-open gallery-photo-03">
+                            <img src="../assets/img/aplicacoes/galeria/miniaturas/passarela-coberta-01.webp" width="768" height="576" loading="lazy" decoding="async" alt="Passarela coberta vista de cima em meio a edificações e vegetação.">
+                            <span class="gallery-item__expand" aria-hidden="true"><img src="../assets/icons/gallery/expand.svg" width="20" height="20" alt=""></span>
+                        </a>
+                        <figcaption class="gallery-item__caption">
+                            <span class="gallery-item__category">Circulação e acessos</span>
+                            <strong id="gallery-photo-03">Passarela coberta</strong>
+                            <span class="gallery-item__description">Vista elevada de um percurso coberto entre edificações.</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="gallery-item gallery-item--04" data-category="lazer">
+                        <a class="gallery-item__media" href="../assets/img/aplicacoes/galeria/ampliadas/piscina-coberta-01.webp" data-width="1080" data-height="1080" aria-labelledby="gallery-open gallery-photo-04">
+                            <img src="../assets/img/aplicacoes/galeria/miniaturas/piscina-coberta-01.webp" width="640" height="640" loading="lazy" decoding="async" alt="Piscina sob uma estrutura de cobertura com vigas escuras.">
+                            <span class="gallery-item__expand" aria-hidden="true"><img src="../assets/icons/gallery/expand.svg" width="20" height="20" alt=""></span>
+                        </a>
+                        <figcaption class="gallery-item__caption">
+                            <span class="gallery-item__category">Pergolados e lazer</span>
+                            <strong id="gallery-photo-04">Piscina coberta</strong>
+                            <span class="gallery-item__description">Estrutura sobre a área de uma piscina, com o jardim ao fundo.</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="gallery-item gallery-item--05" data-category="circulacao">
+                        <a class="gallery-item__media" href="../assets/img/projetos/cobertura-condominial.webp" data-width="1600" data-height="1200" aria-labelledby="gallery-open gallery-photo-05">
+                            <img src="../assets/img/aplicacoes/galeria/miniaturas/cobertura-condominial.webp" width="768" height="576" loading="lazy" decoding="async" alt="Estrutura de cobertura na entrada de um edifício residencial.">
+                            <span class="gallery-item__expand" aria-hidden="true"><img src="../assets/icons/gallery/expand.svg" width="20" height="20" alt=""></span>
+                        </a>
+                        <figcaption class="gallery-item__caption">
+                            <span class="gallery-item__category">Circulação e acessos</span>
+                            <strong id="gallery-photo-05">Cobertura condominial</strong>
+                            <span class="gallery-item__description">Cobertura junto ao acesso de um edifício residencial.</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="gallery-item gallery-item--06" data-category="circulacao">
+                        <a class="gallery-item__media" href="../assets/img/aplicacoes/galeria/ampliadas/cobertura-curva-01.webp" data-width="1599" data-height="899" aria-labelledby="gallery-open gallery-photo-06">
+                            <img src="../assets/img/aplicacoes/galeria/miniaturas/cobertura-curva-01.webp" width="768" height="432" loading="lazy" decoding="async" alt="Cobertura curva vista de baixo, com arcos e travessas aparentes.">
+                            <span class="gallery-item__expand" aria-hidden="true"><img src="../assets/icons/gallery/expand.svg" width="20" height="20" alt=""></span>
+                        </a>
+                        <figcaption class="gallery-item__caption">
+                            <span class="gallery-item__category">Circulação e acessos</span>
+                            <strong id="gallery-photo-06">Cobertura curva</strong>
+                            <span class="gallery-item__description">Vista interna de uma cobertura com arcos alinhados ao longo do vão.</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="gallery-item gallery-item--07" data-category="lazer">
+                        <a class="gallery-item__media" href="../assets/img/aplicacoes/galeria/ampliadas/area-recreativa-coberta-01.webp" data-width="1080" data-height="810" aria-labelledby="gallery-open gallery-photo-07">
+                            <img src="../assets/img/aplicacoes/galeria/miniaturas/area-recreativa-coberta-01.webp" width="768" height="576" loading="lazy" decoding="async" alt="Cobertura com pilares e travessas vermelhas sobre uma área de recreação.">
+                            <span class="gallery-item__expand" aria-hidden="true"><img src="../assets/icons/gallery/expand.svg" width="20" height="20" alt=""></span>
+                        </a>
+                        <figcaption class="gallery-item__caption">
+                            <span class="gallery-item__category">Pergolados e lazer</span>
+                            <strong id="gallery-photo-07">área recreativa coberta</strong>
+                            <span class="gallery-item__description">Estrutura vermelha de cobertura em uma área recreativa.</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="gallery-item gallery-item--08" data-category="coberturas">
+                        <a class="gallery-item__media" href="../assets/img/aplicacoes/galeria/ampliadas/vao-residencial-coberto-01.webp" data-width="1280" data-height="720" aria-labelledby="gallery-open gallery-photo-08">
+                            <img src="../assets/img/aplicacoes/galeria/miniaturas/vao-residencial-coberto-01.webp" width="768" height="432" loading="lazy" decoding="async" alt="Travessas escuras formando uma malha sob uma cobertura entre paredes.">
+                            <span class="gallery-item__expand" aria-hidden="true"><img src="../assets/icons/gallery/expand.svg" width="20" height="20" alt=""></span>
+                        </a>
+                        <figcaption class="gallery-item__caption">
+                            <span class="gallery-item__category">Coberturas residenciais</span>
+                            <strong id="gallery-photo-08">Vão residencial coberto</strong>
+                            <span class="gallery-item__description">Vista inferior de uma cobertura com travessas escuras entre paredes.</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="gallery-item gallery-item--09" data-category="circulacao">
+                        <a class="gallery-item__media" href="../assets/img/aplicacoes/galeria/ampliadas/corredor-coberto-01.webp" data-width="1038" data-height="830" aria-labelledby="gallery-open gallery-photo-09">
+                            <img src="../assets/img/aplicacoes/galeria/miniaturas/corredor-coberto-01.webp" width="768" height="614" loading="lazy" decoding="async" alt="Cobertura azul sustentada por travessas claras em um corredor estreito.">
+                            <span class="gallery-item__expand" aria-hidden="true"><img src="../assets/icons/gallery/expand.svg" width="20" height="20" alt=""></span>
+                        </a>
+                        <figcaption class="gallery-item__caption">
+                            <span class="gallery-item__category">Circulação e acessos</span>
+                            <strong id="gallery-photo-09">Corredor coberto</strong>
+                            <span class="gallery-item__description">Vista de baixo de um corredor com cobertura azul entre paredes claras.</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="gallery-item gallery-item--10" data-category="lazer">
+                        <a class="gallery-item__media" href="../assets/img/aplicacoes/galeria/ampliadas/pergolado-detalhe-01.webp" data-width="1280" data-height="720" aria-labelledby="gallery-open gallery-photo-10">
+                            <img src="../assets/img/aplicacoes/galeria/miniaturas/pergolado-detalhe-01.webp" width="768" height="432" loading="lazy" decoding="async" alt="Travessas de madeira de um pergolado vistas de baixo.">
+                            <span class="gallery-item__expand" aria-hidden="true"><img src="../assets/icons/gallery/expand.svg" width="20" height="20" alt=""></span>
+                        </a>
+                        <figcaption class="gallery-item__caption">
+                            <span class="gallery-item__category">Pergolados e lazer</span>
+                            <strong id="gallery-photo-10">Detalhe de pergolado</strong>
+                            <span class="gallery-item__description">Vista inferior que destaca as travessas da estrutura.</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="gallery-item gallery-item--11" data-category="coberturas">
+                        <a class="gallery-item__media" href="../assets/img/aplicacoes/galeria/ampliadas/area-residencial-coberta-01.webp" data-width="1280" data-height="720" aria-labelledby="gallery-open gallery-photo-11">
+                            <img src="../assets/img/aplicacoes/galeria/miniaturas/area-residencial-coberta-01.webp" width="768" height="432" loading="lazy" decoding="async" alt="Cobertura com travessas claras sobre área junto a uma parede de pedra.">
+                            <span class="gallery-item__expand" aria-hidden="true"><img src="../assets/icons/gallery/expand.svg" width="20" height="20" alt=""></span>
+                        </a>
+                        <figcaption class="gallery-item__caption">
+                            <span class="gallery-item__category">Coberturas residenciais</span>
+                            <strong id="gallery-photo-11">área residencial coberta</strong>
+                            <span class="gallery-item__description">Cobertura clara junto a uma parede revestida de pedra.</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="gallery-item gallery-item--12" data-category="circulacao">
+                        <a class="gallery-item__media" href="../assets/img/aplicacoes/galeria/ampliadas/acesso-coberto-01.webp" data-width="1599" data-height="899" aria-labelledby="gallery-open gallery-photo-12">
+                            <img src="../assets/img/aplicacoes/galeria/miniaturas/acesso-coberto-01.webp" width="768" height="432" loading="lazy" decoding="async" alt="Estrutura de cobertura junto a pilares em um caminho de acesso.">
+                            <span class="gallery-item__expand" aria-hidden="true"><img src="../assets/icons/gallery/expand.svg" width="20" height="20" alt=""></span>
+                        </a>
+                        <figcaption class="gallery-item__caption">
+                            <span class="gallery-item__category">Circulação e acessos</span>
+                            <strong id="gallery-photo-12">Acesso coberto</strong>
+                            <span class="gallery-item__description">Cobertura junto a um acesso entre pilares e paredes.</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="gallery-item gallery-item--13" data-category="circulacao">
+                        <a class="gallery-item__media" href="../assets/img/aplicacoes/galeria/ampliadas/passarela-interna-01.webp" data-width="1200" data-height="1600" aria-labelledby="gallery-open gallery-photo-13">
+                            <img src="../assets/img/aplicacoes/galeria/miniaturas/passarela-interna-01.webp" width="696" height="928" loading="lazy" decoding="async" alt="Passarela vista de dentro, com cobertura curva e vegetação nas laterais.">
+                            <span class="gallery-item__expand" aria-hidden="true"><img src="../assets/icons/gallery/expand.svg" width="20" height="20" alt=""></span>
+                        </a>
+                        <figcaption class="gallery-item__caption">
+                            <span class="gallery-item__category">Circulação e acessos</span>
+                            <strong id="gallery-photo-13">Vista interna de passarela</strong>
+                            <span class="gallery-item__description">Vista longitudinal de uma passagem protegida por cobertura curva.</span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <dialog class="gallery-lightbox" aria-labelledby="gallery-lightbox-title">
+            <div class="gallery-lightbox__layout">
+                <header class="gallery-lightbox__top">
+                    <h2 class="visually-hidden" id="gallery-lightbox-title">Visualizador de fotografias</h2>
+                    <p class="gallery-lightbox__counter"></p>
+                    <button class="gallery-lightbox__button" type="button" data-close aria-label="Fechar visualizador" autofocus>
+                        <img src="../assets/icons/gallery/close.svg" width="24" height="24" alt="">
+                    </button>
+                </header>
+                <div class="gallery-lightbox__stage">
+                    <p class="gallery-lightbox__error" role="status" hidden>Não foi possível carregar a fotografia. <a>Abrir imagem diretamente</a></p>
+                </div>
+                <div class="gallery-lightbox__bottom">
+                    <div class="gallery-lightbox__caption" aria-live="polite" aria-atomic="true">
+                        <strong></strong>
+                        <p></p>
+                    </div>
+                    <div class="gallery-lightbox__controls" role="group" aria-label="Navegação entre fotografias">
+                        <button class="gallery-lightbox__button" type="button" data-step="-1" aria-label="Fotografia anterior">
+                            <img src="../assets/icons/gallery/arrow-left.svg" width="24" height="24" alt="">
+                        </button>
+                        <button class="gallery-lightbox__button" type="button" data-step="1" aria-label="Próxima fotografia">
+                            <img src="../assets/icons/gallery/arrow-right.svg" width="24" height="24" alt="">
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </dialog>
+
+        <section class="applications-products" aria-labelledby="applications-products-title">
+            <div class="container applications-callout">
+                <div>
+                    <p class="applications-eyebrow">Conheça nossos materiais</p>
+                    <h2 id="applications-products-title">Conheça os materiais por trás dessas possibilidades.</h2>
+                    <p>Explore nossa linha de policarbonato, ACM, acrílicos e suprimentos para diferentes projetos.</p>
+                </div>
+                <a class="button applications-button applications-button--orange" href="produtos.html">Conhecer produtos <span aria-hidden="true">&#8594;</span></a>
+            </div>
+        </section>
+
+        <section class="applications-contact" aria-labelledby="applications-contact-title">
+            <div class="container applications-callout">
+                <div>
+                    <h2 id="applications-contact-title">Vamos conversar sobre seu próximo projeto?</h2>
+                    <p>Consulte as possibilidades de materiais para sua necessidade.</p>
+                </div>
+                <a class="button applications-button" href="contato.html">Fale conosco</a>
+            </div>
+        </section>
     </main>
 
     <footer class="site-footer">
@@ -69,7 +298,6 @@
                         <li><a href="../index.html">Início</a></li>
                         <li><a href="produtos.html">Produtos</a></li>
                         <li><a href="aplicacoes.html" aria-current="page">Aplicações</a></li>
-                        <li><a href="marcas.html">Marcas</a></li>
                         <li><a href="projetos.html">Projetos</a></li>
                         <li><a href="sobre.html">Sobre nós</a></li>
                         <li><a href="contato.html">Contato</a></li>
@@ -79,10 +307,10 @@
                 <div class="site-footer__column">
                     <h2 class="site-footer__heading">Nossos materiais</h2>
                     <ul class="site-footer__links" role="list">
-                        <li><a href="produtos.html">Policarbonato</a></li>
-                        <li><a href="produtos.html">ACM</a></li>
-                        <li><a href="produtos.html">Acrílicos</a></li>
-                        <li><a href="produtos.html">Suprimentos</a></li>
+                        <li><a href="produtos.html#policarbonato">Policarbonato</a></li>
+                        <li><a href="produtos.html#acm">ACM</a></li>
+                        <li><a href="produtos.html#acrilicos">Acrílicos</a></li>
+                        <li><a href="produtos.html#suprimentos">Suprimentos</a></li>
                     </ul>
                 </div>
 

@@ -135,6 +135,24 @@
     }
 }
 
+@media (max-width: 47.99rem) {
+    .home-hero__inner {
+        padding-top: clamp(10rem, 48vw, 17rem);
+    }
+
+    .home-hero__panel h1 {
+        text-wrap: balance;
+    }
+
+    .home-hero__panel p {
+        margin-top: var(--space-3);
+    }
+
+    .home-hero__actions {
+        margin-top: var(--space-4);
+    }
+}
+
 /* 04. Linha de materiais */
 .materials-section {
     padding-block: clamp(var(--space-7), 6vw, 5.5rem) clamp(var(--space-6), 3vw, var(--space-7));
