@@ -13,7 +13,8 @@
 
     const revealGroups = document.querySelectorAll(
         ".applications-section__intro, .applications-section__list, .projects-section__header, .projects-section__grid, " +
-        ".about-section__content, .about-section__brand-panel, .contact-strip__layout"
+        ".about-section__content, .about-section__brand-panel, .contact-strip__layout, " +
+        ".product-category__content, .product-category__media"
     );
     if (!revealGroups.length || !("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
         return;
