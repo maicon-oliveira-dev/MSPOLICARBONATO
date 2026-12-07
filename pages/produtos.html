@@ -3,13 +3,14 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Página de produtos da MS Policarbonato.">
-    <title>Produtos | MS Policarbonato</title>
+    <meta name="description" content="Conheça a linha de policarbonato, ACM, acrílicos e suprimentos da MS Policarbonato para projetos de arquitetura, construção e comunicação visual.">
+    <title>Produtos | Policarbonato, ACM e Acrílicos | MS Policarbonato</title>
+    <script src="../assets/js/menu.js"></script>
     <link rel="stylesheet" href="../assets/css/tokens.css">
     <link rel="stylesheet" href="../assets/css/base.css">
     <link rel="stylesheet" href="../assets/css/components.css">
     <link rel="stylesheet" href="../assets/css/pages.css">
-    <script src="../assets/js/menu.js" defer></script>
+    <link rel="stylesheet" href="../assets/css/produtos.css">
     <script src="../assets/js/main.js" defer></script>
 </head>
 <body>
@@ -38,7 +39,6 @@
                     <li><a href="../index.html">Início</a></li>
                     <li><a href="produtos.html" aria-current="page">Produtos</a></li>
                     <li><a href="aplicacoes.html">Aplicações</a></li>
-                    <li><a href="marcas.html">Marcas</a></li>
                     <li><a href="projetos.html">Projetos</a></li>
                     <li><a href="sobre.html">Sobre</a></li>
                     <li><a href="contato.html">Contato</a></li>
@@ -48,9 +48,171 @@
         </div>
     </header>
 
-    <main class="container page-intro" id="main-content" tabindex="-1">
-        <h1>Produtos</h1>
-        <p>As informações de produtos estão em preparação.</p>
+    <main id="main-content" tabindex="-1">
+        <section class="products-hero" aria-labelledby="products-title">
+            <picture class="products-hero__media">
+                <img src="../assets/img/produtos/home_produtos.webp" width="1672" height="941" fetchpriority="high" alt="">
+            </picture>
+            <div class="products-hero__overlay" aria-hidden="true"></div>
+            <div class="container products-hero__layout">
+                <div class="products-hero__content">
+                    <nav class="products-hero__breadcrumb" aria-label="Localização na página">
+                        <ol>
+                            <li><a href="../index.html">Início</a></li>
+                            <li><span aria-hidden="true">/</span> <span aria-current="page">Produtos</span></li>
+                        </ol>
+                    </nav>
+                    <p class="products-hero__eyebrow">Nossa linha de materiais</p>
+                    <h1 class="products-hero__title" id="products-title">Materiais para construir novas possibilidades.</h1>
+                    <p class="products-hero__description">Conheça nossa linha de policarbonato, ACM, acrílicos e suprimentos para projetos de arquitetura, construção e comunicação visual.</p>
+                    <div class="products-hero__actions">
+                        <a class="button products-hero__action products-hero__action--primary" href="#materiais">Explorar materiais <span aria-hidden="true">→</span></a>
+                        <a class="button products-hero__action products-hero__action--secondary" href="contato.html">Fale conosco</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <nav class="materials-nav" id="materiais" aria-label="Categorias de materiais" tabindex="-1">
+            <ul class="container materials-nav__list" role="list">
+                <li>
+                    <a class="materials-nav__link" href="#policarbonato">
+                        <img src="../assets/icons/applications/residencial.svg" width="24" height="24" alt="">
+                        <span>Policarbonato</span>
+                        <span class="materials-nav__arrow" aria-hidden="true">↓</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="materials-nav__link" href="#acm">
+                        <img src="../assets/icons/applications/comercial.svg" width="24" height="24" alt="">
+                        <span>ACM</span>
+                        <span class="materials-nav__arrow" aria-hidden="true">↓</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="materials-nav__link" href="#acrilicos">
+                        <img src="../assets/icons/applications/personalizado.svg" width="24" height="24" alt="">
+                        <span>Acrílicos</span>
+                        <span class="materials-nav__arrow" aria-hidden="true">↓</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="materials-nav__link" href="#suprimentos">
+                        <img src="../assets/icons/institucional/solucoes.svg" width="24" height="24" alt="">
+                        <span>Suprimentos</span>
+                        <span class="materials-nav__arrow" aria-hidden="true">↓</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <section class="product-category" id="policarbonato" aria-labelledby="policarbonato-title" tabindex="-1">
+            <div class="container product-category__layout">
+                <div class="product-category__content">
+                    <p class="product-category__eyebrow"><span aria-hidden="true">01</span> Linha de materiais</p>
+                    <h2 class="product-category__title" id="policarbonato-title">Policarbonato</h2>
+                    <p class="product-category__subtitle">Luminosidade e versatilidade para seus projetos.</p>
+                    <p class="product-category__description">O policarbonato oferece diferentes possibilidades para projetos que valorizam a entrada de luz e a integração entre materiais e arquitetura. É uma alternativa para coberturas e diversas aplicações residenciais e comerciais.</p>
+                    <ul class="product-category__applications" aria-label="Possibilidades de aplicação" role="list">
+                        <li>Coberturas residenciais e comerciais</li>
+                        <li>Pergolados e áreas de convivência</li>
+                        <li>Garagens e passagens cobertas</li>
+                        <li>Projetos com iluminação natural</li>
+                    </ul>
+                    <a class="button product-category__action" href="#orcamento">Consultar policarbonato <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="product-category__media">
+                    <img src="../assets/img/produtos/policarbonato.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Ilustração de chapas de policarbonato empilhadas, com canais internos aparentes.">
+                </div>
+            </div>
+        </section>
+
+        <section class="product-category product-category--reverse product-category--alternate" id="acm" aria-labelledby="acm-title" tabindex="-1">
+            <div class="container product-category__layout">
+                <div class="product-category__content">
+                    <p class="product-category__eyebrow"><span aria-hidden="true">02</span> Linha de materiais</p>
+                    <h2 class="product-category__title" id="acm-title">ACM</h2>
+                    <p class="product-category__subtitle">Acabamentos que valorizam a arquitetura.</p>
+                    <p class="product-category__description">Os painéis compostos de alumínio, conhecidos como ACM, oferecem possibilidades para revestimentos, fachadas e acabamentos, contribuindo para uma linguagem arquitetônica contemporânea.</p>
+                    <ul class="product-category__applications" aria-label="Possibilidades de aplicação" role="list">
+                        <li>Fachadas comerciais</li>
+                        <li>Revestimentos</li>
+                        <li>Comunicação visual</li>
+                        <li>Acabamentos arquitetônicos</li>
+                    </ul>
+                    <a class="button product-category__action" href="#orcamento">Consultar ACM <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="product-category__media">
+                    <img src="../assets/img/produtos/acm.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Ilustração de amostras de painéis de ACM dispostas em leque.">
+                </div>
+            </div>
+        </section>
+
+        <section class="product-category" id="acrilicos" aria-labelledby="acrilicos-title" tabindex="-1">
+            <div class="container product-category__layout">
+                <div class="product-category__content">
+                    <p class="product-category__eyebrow"><span aria-hidden="true">03</span> Linha de materiais</p>
+                    <h2 class="product-category__title" id="acrilicos-title">Acrílicos</h2>
+                    <p class="product-category__subtitle">Transparência e criatividade em novas formas.</p>
+                    <p class="product-category__description">O acrílico é um material versátil, utilizado em diferentes projetos comerciais, decorativos e personalizados. Suas possibilidades estéticas permitem explorar transparência, cores e composições visuais.</p>
+                    <ul class="product-category__applications" aria-label="Possibilidades de aplicação" role="list">
+                        <li>Comunicação visual</li>
+                        <li>Expositores</li>
+                        <li>Elementos decorativos</li>
+                        <li>Projetos personalizados</li>
+                    </ul>
+                    <a class="button product-category__action" href="#orcamento">Consultar acrílicos <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="product-category__media">
+                    <img src="../assets/img/produtos/acrilicos.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Ilustração de chapas de acrílico transparentes e coloridas em camadas.">
+                </div>
+            </div>
+        </section>
+
+        <section class="product-category product-category--reverse product-category--alternate" id="suprimentos" aria-labelledby="suprimentos-title" tabindex="-1">
+            <div class="container product-category__layout">
+                <div class="product-category__content">
+                    <p class="product-category__eyebrow"><span aria-hidden="true">04</span> Linha de materiais</p>
+                    <h2 class="product-category__title" id="suprimentos-title">Suprimentos</h2>
+                    <p class="product-category__subtitle">Complementos que fazem parte do projeto.</p>
+                    <p class="product-category__description">Materiais complementares desempenham um papel importante na montagem, fixação e acabamento de diferentes soluções. Conheça a linha de suprimentos da MS Policarbonato e consulte as opções adequadas à sua necessidade.</p>
+                    <ul class="product-category__applications" aria-label="Possibilidades de utilização" role="list">
+                        <li>Montagem</li>
+                        <li>Fixação</li>
+                        <li>Acabamento</li>
+                        <li>Complementação de estruturas</li>
+                    </ul>
+                    <a class="button product-category__action" href="#orcamento">Consultar suprimentos <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="product-category__media">
+                    <img src="../assets/img/produtos/suprimentos.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Ilustração de perfis, fitas e acessórios organizados sobre uma bancada.">
+                </div>
+            </div>
+        </section>
+
+        <section class="products-applications" aria-labelledby="products-applications-title">
+            <div class="container products-applications__layout">
+                <div>
+                    <p class="products-applications__eyebrow">Possibilidades de aplicação</p>
+                    <h2 id="products-applications-title">O material certo faz a diferença em cada projeto.</h2>
+                    <p>Explore possibilidades para arquitetura residencial, fachadas comerciais, coberturas e projetos personalizados.</p>
+                </div>
+                <a class="button products-applications__action" href="aplicacoes.html">Conhecer aplicações <span aria-hidden="true">→</span></a>
+            </div>
+        </section>
+
+        <section class="products-contact" id="orcamento" aria-labelledby="products-contact-title" tabindex="-1">
+            <div class="container products-contact__layout">
+                <div>
+                    <h2 id="products-contact-title">Precisa de ajuda para escolher o material certo?</h2>
+                    <p>Entre em contato com a MS Policarbonato para consultar as opções para seu projeto.</p>
+                </div>
+                <a class="button products-contact__action" href="contato.html">
+                    <img src="../assets/icons/institucional/atendimento.svg" width="16" height="16" alt="">
+                    Fale conosco
+                </a>
+            </div>
+        </section>
     </main>
 
     <footer class="site-footer">
@@ -69,7 +231,6 @@
                         <li><a href="../index.html">Início</a></li>
                         <li><a href="produtos.html" aria-current="page">Produtos</a></li>
                         <li><a href="aplicacoes.html">Aplicações</a></li>
-                        <li><a href="marcas.html">Marcas</a></li>
                         <li><a href="projetos.html">Projetos</a></li>
                         <li><a href="sobre.html">Sobre nós</a></li>
                         <li><a href="contato.html">Contato</a></li>
@@ -79,10 +240,10 @@
                 <div class="site-footer__column">
                     <h2 class="site-footer__heading">Nossos materiais</h2>
                     <ul class="site-footer__links" role="list">
-                        <li><a href="produtos.html">Policarbonato</a></li>
-                        <li><a href="produtos.html">ACM</a></li>
-                        <li><a href="produtos.html">Acrílicos</a></li>
-                        <li><a href="produtos.html">Suprimentos</a></li>
+                        <li><a href="produtos.html#policarbonato">Policarbonato</a></li>
+                        <li><a href="produtos.html#acm">ACM</a></li>
+                        <li><a href="produtos.html#acrilicos">Acrílicos</a></li>
+                        <li><a href="produtos.html#suprimentos">Suprimentos</a></li>
                     </ul>
                 </div>
 

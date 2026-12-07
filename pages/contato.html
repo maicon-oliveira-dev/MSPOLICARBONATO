@@ -3,13 +3,14 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Página de contato da MS Policarbonato.">
+    <meta name="description" content="Entre em contato com a MS Policarbonato e conheça nossa linha de policarbonato, ACM, acrílicos e suprimentos.">
     <title>Contato | MS Policarbonato</title>
+    <script src="../assets/js/menu.js"></script>
     <link rel="stylesheet" href="../assets/css/tokens.css">
     <link rel="stylesheet" href="../assets/css/base.css">
     <link rel="stylesheet" href="../assets/css/components.css">
     <link rel="stylesheet" href="../assets/css/pages.css">
-    <script src="../assets/js/menu.js" defer></script>
+    <link rel="stylesheet" href="../assets/css/contato.css">
     <script src="../assets/js/main.js" defer></script>
 </head>
 <body>
@@ -38,7 +39,6 @@
                     <li><a href="../index.html">Início</a></li>
                     <li><a href="produtos.html">Produtos</a></li>
                     <li><a href="aplicacoes.html">Aplicações</a></li>
-                    <li><a href="marcas.html">Marcas</a></li>
                     <li><a href="projetos.html">Projetos</a></li>
                     <li><a href="sobre.html">Sobre</a></li>
                     <li><a href="contato.html" aria-current="page">Contato</a></li>
@@ -48,9 +48,78 @@
         </div>
     </header>
 
-    <main class="container page-intro" id="main-content" tabindex="-1">
-        <h1>Contato</h1>
-        <p>As informações de contato estão em preparação.</p>
+    <main class="contact-page" id="main-content" tabindex="-1">
+        <section class="contact-hero" aria-labelledby="contact-title">
+            <div class="container contact-hero__content">
+                <nav class="contact-hero__breadcrumb" aria-label="Localização na página">
+                    <ol role="list">
+                        <li><a href="../index.html">Início</a></li>
+                        <li><span aria-hidden="true">/</span> <span aria-current="page">Contato</span></li>
+                    </ol>
+                </nav>
+                <p class="contact-eyebrow">Atendimento comercial</p>
+                <h1 id="contact-title">Vamos conversar sobre seu projeto.</h1>
+                <p>Entre em contato com a MS Policarbonato e conheça as possibilidades de materiais para sua necessidade.</p>
+            </div>
+        </section>
+
+        <section class="contact-channels" aria-labelledby="contact-channels-title">
+            <div class="container contact-channels__layout">
+                <h2 id="contact-channels-title">Fale com nossa empresa.</h2>
+                <ul class="contact-channels__list" role="list">
+                    <li>
+                        <a class="contact-channel" href="https://www.instagram.com/mspolicarbonato/">
+                            <span class="contact-channel__icon" aria-hidden="true">
+                                <img src="../assets/icons/institucional/instagram.svg" width="24" height="24" alt="">
+                            </span>
+                            <span class="contact-channel__label">
+                                <strong>Instagram</strong>
+                                <span class="contact-channel__detail">@mspolicarbonato</span>
+                            </span>
+                            <span class="contact-channel__arrow" aria-hidden="true">↗</span>
+                        </a>
+                    </li>
+                </ul>
+                <!-- Usar este modelo para inserir WhatsApp, telefone e e-mail na lista após confirmação. -->
+                <template id="contact-channel-template">
+                    <li>
+                        <a class="contact-channel">
+                            <span class="contact-channel__icon" aria-hidden="true"></span>
+                            <span class="contact-channel__label">
+                                <strong></strong>
+                                <span class="contact-channel__detail"></span>
+                            </span>
+                            <span class="contact-channel__arrow" aria-hidden="true">↗</span>
+                        </a>
+                    </li>
+                </template>
+            </div>
+        </section>
+
+        <section class="contact-location" aria-labelledby="contact-location-title">
+            <div class="container contact-location__layout">
+                <div class="contact-location__content">
+                    <p class="contact-eyebrow">Nossa estrutura</p>
+                    <h2 id="contact-location-title">Conheça nosso espaço.</h2>
+                    <p>Conheça a MS Policarbonato e nossa linha de materiais para diferentes aplicações arquitetônicas e comerciais.</p>
+                    <!-- Inserir somente dados confirmados. O mapa poderá ser adicionado abaixo deste bloco. -->
+                    <template id="contact-location-template">
+                        <div class="contact-location__details">
+                            <address></address>
+                            <dl>
+                                <dt>Horários de funcionamento</dt>
+                                <dd></dd>
+                            </dl>
+                            <a class="button">Como chegar</a>
+                        </div>
+                    </template>
+                </div>
+                <figure class="contact-facade">
+                    <img src="../assets/img/contato/fachada-ms-policarbonato.webp" width="1548" height="1016" loading="lazy" decoding="async" alt="Fachada da MS Policarbonato com letreiro da empresa e portão central.">
+                    <figcaption>Fachada da MS Policarbonato.</figcaption>
+                </figure>
+            </div>
+        </section>
     </main>
 
     <footer class="site-footer">
@@ -69,7 +138,6 @@
                         <li><a href="../index.html">Início</a></li>
                         <li><a href="produtos.html">Produtos</a></li>
                         <li><a href="aplicacoes.html">Aplicações</a></li>
-                        <li><a href="marcas.html">Marcas</a></li>
                         <li><a href="projetos.html">Projetos</a></li>
                         <li><a href="sobre.html">Sobre nós</a></li>
                         <li><a href="contato.html" aria-current="page">Contato</a></li>
@@ -79,10 +147,10 @@
                 <div class="site-footer__column">
                     <h2 class="site-footer__heading">Nossos materiais</h2>
                     <ul class="site-footer__links" role="list">
-                        <li><a href="produtos.html">Policarbonato</a></li>
-                        <li><a href="produtos.html">ACM</a></li>
-                        <li><a href="produtos.html">Acrílicos</a></li>
-                        <li><a href="produtos.html">Suprimentos</a></li>
+                        <li><a href="produtos.html#policarbonato">Policarbonato</a></li>
+                        <li><a href="produtos.html#acm">ACM</a></li>
+                        <li><a href="produtos.html#acrilicos">Acrílicos</a></li>
+                        <li><a href="produtos.html#suprimentos">Suprimentos</a></li>
                     </ul>
                 </div>
 
